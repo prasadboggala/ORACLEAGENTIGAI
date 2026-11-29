@@ -1,3 +1,6 @@
+Oracle Agentic AI Foundations
+====
+
 <img width="1842" height="997" alt="image" src="https://github.com/user-attachments/assets/7ad371d0-9510-4157-814d-00386e467d53" /><img width="1804" height="816" alt="image" src="https://github.com/user-attachments/assets/cf618a41-8184-44cd-83cf-63931f544532" /># ou-generativeai-pro
 ou-generativeai-pro
 
@@ -386,6 +389,120 @@ Agentic AI for Oracle AI Database
 -----
 
 <img width="1772" height="948" alt="image" src="https://github.com/user-attachments/assets/50c32daf-bc2b-4cfa-a907-edacb6692269" />
+
+<img width="1887" height="976" alt="image" src="https://github.com/user-attachments/assets/f710826b-7aad-4692-b73a-f94b9b0d6efc" />
+
+Introduction to Oracle AI wVector search
+--
+
+<img width="1793" height="927" alt="image" src="https://github.com/user-attachments/assets/d2f22622-905b-429c-81f2-8a3116b6bbc4" />
+
+<img width="1847" height="970" alt="image" src="https://github.com/user-attachments/assets/85d21ae8-dfe3-46f5-ae56-048f0112aeb3" />
+
+<img width="1879" height="948" alt="image" src="https://github.com/user-attachments/assets/68e400ac-3f79-44ac-859c-b546f602c9a2" />
+
+<img width="1870" height="956" alt="image" src="https://github.com/user-attachments/assets/730e2ca5-c13c-4cf4-a542-a24947833841" />
+
+HNSW - Hierarchical network small world index
+
+<img width="1857" height="978" alt="image" src="https://github.com/user-attachments/assets/e8d40853-9c73-45de-a130-c1790880cbc0" />
+
+ONNX - Open neural network exchange
+
+<img width="1864" height="1003" alt="image" src="https://github.com/user-attachments/assets/65b49c84-4285-4662-80c7-03723b54ad31" />
+
+<img width="1813" height="969" alt="image" src="https://github.com/user-attachments/assets/da6cc87a-174f-4ac4-a013-ffce713d893f" />
+
+<img width="1878" height="1016" alt="image" src="https://github.com/user-attachments/assets/b1311acb-7f14-4ae6-abe2-fa7102ed2ebd" />
+
+<img width="1854" height="991" alt="image" src="https://github.com/user-attachments/assets/37a4eded-7cef-4d95-954c-04662aa08aba" />
+
+
+Oracle AI Vector Search Demo
+
+<img width="1817" height="1030" alt="image" src="https://github.com/user-attachments/assets/e6c83e19-5a2a-462b-aa2a-a33aeb671773" />
+
+<img width="1791" height="1024" alt="image" src="https://github.com/user-attachments/assets/60274d69-14ab-482d-9b84-b5b4836b865c" />
+
+<img width="1437" height="1002" alt="image" src="https://github.com/user-attachments/assets/2d5e5ec1-21a9-476c-b9e7-b4b2861631b0" />
+
+<img width="1472" height="1007" alt="image" src="https://github.com/user-attachments/assets/8bacad19-2d02-4e73-aabd-a39027ce9890" />
+
+<img width="1539" height="978" alt="image" src="https://github.com/user-attachments/assets/55e8e6fc-4d04-4e47-86c2-3070ddb6fdbc" />
+
+<img width="1644" height="1044" alt="image" src="https://github.com/user-attachments/assets/083b727d-5690-478c-8269-56dee95b2545" />
+
+
+<img width="1583" height="976" alt="image" src="https://github.com/user-attachments/assets/16728fcb-255f-4d92-a9a2-f60ddef2bd55" />
+
+
+Oracle AI Database Private Agent Factory
+--
+
+<img width="1843" height="923" alt="image" src="https://github.com/user-attachments/assets/e493b7c9-fdc5-4861-b651-c5694079522c" />
+
+
+<img width="1866" height="841" alt="image" src="https://github.com/user-attachments/assets/09b1054b-2f7f-4c10-8cd6-a85deefa4fe8" />
+
+<img width="1909" height="875" alt="image" src="https://github.com/user-attachments/assets/9b8851b4-13d2-439c-9b16-70b25ee8b83d" />
+
+<img width="1842" height="911" alt="image" src="https://github.com/user-attachments/assets/e4df7d12-e04c-4ef6-b447-a7d8e55b7db9" />
+
+
+Demo on private Agent factory
+--
+
+<img width="1919" height="1024" alt="image" src="https://github.com/user-attachments/assets/9bf366c8-8195-4678-9d9f-118e82699d7e" />
+
+
+<img width="1919" height="885" alt="image" src="https://github.com/user-attachments/assets/7e24debc-442f-4538-9947-8e294b222415" />
+
+
+<img width="1920" height="975" alt="image" src="https://github.com/user-attachments/assets/55874952-531b-4a29-a0ce-169cee969f47" />
+
+
+<img width="1899" height="956" alt="image" src="https://github.com/user-attachments/assets/2df92314-fdcb-4635-b197-18bd0b16c745" />
+
+
+<img width="1918" height="776" alt="image" src="https://github.com/user-attachments/assets/9d3c8e38-16bf-47ca-b690-60942a80899a" />
+
+
+<img width="1913" height="971" alt="image" src="https://github.com/user-attachments/assets/da5b261a-d3ef-4d33-b133-bd0da3ee1a84" />
+
+
+<img width="1918" height="761" alt="image" src="https://github.com/user-attachments/assets/2bd5ac60-6070-40ff-aa9b-911ceb0f6911" />
+
+
+<img width="1920" height="1024" alt="image" src="https://github.com/user-attachments/assets/911457e8-23e8-4200-95c0-4f7793cba896" />
+
+
+Oracle Autonomous AI Database MCP Server
+--
+
+<img width="1755" height="919" alt="image" src="https://github.com/user-attachments/assets/6054fb8f-aa6c-47bd-b3f2-6c0330a71d99" />
+
+<img width="1804" height="993" alt="image" src="https://github.com/user-attachments/assets/c3f21612-c9b1-459c-8c5f-7cdc4316f837" />
+
+
+<img width="1864" height="1000" alt="image" src="https://github.com/user-attachments/assets/0723ae8f-69b8-4034-b832-4255c3844b2f" />
+
+<img width="1881" height="954" alt="image" src="https://github.com/user-attachments/assets/4238980b-8833-4777-abdc-17c163989bd6" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

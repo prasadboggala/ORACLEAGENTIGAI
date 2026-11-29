@@ -372,6 +372,26 @@ Documentation page:
 
 <img width="1916" height="1041" alt="image" src="https://github.com/user-attachments/assets/30f6e60d-0108-4355-bf8e-f8fce4829c80" />
 
+Oci Enterprise AI agents - Deploy and scale
+----
+
+<img width="1826" height="907" alt="image" src="https://github.com/user-attachments/assets/dbdd31d9-6328-4fa7-8ad5-69bb07643f91" />
+
+<img width="1835" height="966" alt="image" src="https://github.com/user-attachments/assets/e19fdb94-a580-42e4-a3dd-0777264142eb" />
+
+<img width="1881" height="941" alt="image" src="https://github.com/user-attachments/assets/a8c35958-bcc4-4ed9-a4f5-a1861b427f7f" />
+
+
+Agentic AI for Oracle AI Database
+-----
+
+<img width="1772" height="948" alt="image" src="https://github.com/user-attachments/assets/50c32daf-bc2b-4cfa-a907-edacb6692269" />
+
+
+
+
+
+
 
 
 
